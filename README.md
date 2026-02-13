@@ -1,36 +1,118 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+📌 Smart Bookmark App
 
-## Getting Started
+A fullstack bookmark management application built with Next.js (App Router) and Supabase.
 
-First, run the development server:
+Users can authenticate with Google, securely store bookmarks, and manage them in real time.
 
-```bash
+🚀 Live Demo
+
+🔗 https://your-app-name.vercel.app
+
+🛠 Tech Stack
+
+Frontend: Next.js 16 (App Router), React
+
+Backend: Supabase (PostgreSQL + Auth + Realtime)
+
+Authentication: Google OAuth via Supabase
+
+Database Security: Row Level Security (RLS)
+
+Deployment: Vercel
+
+✨ Features
+
+Google OAuth authentication
+
+Protected routes
+
+Row-Level Security (users only access their own bookmarks)
+
+Create and delete bookmarks
+
+Real-time updates
+
+Search functionality
+
+Sorting (Newest, Oldest, A–Z)
+
+Loading states and empty states
+
+Production deployment on Vercel
+
+🔐 Security
+
+RLS policies enforce:
+
+auth.uid() = user_id
+
+
+Environment variables used for Supabase credentials
+
+No secrets committed to repository
+
+⚙️ Local Setup
+
+Clone the repository:
+
+git clone https://github.com/Teja595/bookmark.git
+cd bookmark
+
+
+Install dependencies:
+
+npm install
+
+
+Create .env.local:
+
+NEXT_PUBLIC_SUPABASE_URL=your_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_key
+
+
+Run development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🧠 Challenges Faced
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Configuring OAuth redirect URLs for both localhost and production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Ensuring correct Supabase RLS configuration
 
-## Learn More
+Preventing unwanted re-renders with useEffect and useCallback
 
-To learn more about Next.js, take a look at the following resources:
+Managing authentication state cleanly with a custom useAuth hook
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+📌 What I Focused On
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Instead of adding excessive features, I focused on:
 
-## Deploy on Vercel
+Clean architecture
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Secure authentication
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Proper state management
+
+Production-ready deployment
+
+Code clarity and maintainability
+
+📬 Contact
+
+Teja Munnangi
+Email: munnangiteja04@gmail.com
+
+🎯 Final Advice
+
+Before submitting:
+
+Open live URL in incognito
+
+Test login
+
+Test add/delete
+
+Refresh
+
+Make sure it works smoothly
