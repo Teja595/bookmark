@@ -7,7 +7,7 @@ export default function LoginPage() {
  await supabase.auth.signInWithOAuth({
   provider: "google",
   options: {
-    redirectTo: "http://localhost:3000/bookmarks",
+    redirectTo: "https://bookmarkk-teja595s-projects.vercel.app/bookmarks",
   },
 });
 
